@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@wangshushuo/bezierjs": "^0.0.4"
+  }
+}

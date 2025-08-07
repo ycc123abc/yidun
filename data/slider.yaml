@@ -1,0 +1,6 @@
+train: E:/learn/nixiang/yidun/yi-dun-reverse/data/data/dataset/train/images
+val: E:/learn/nixiang/yidun/yi-dun-reverse/data/data/dataset/valid/images
+test: E:/learn/nixiang/yidun/yi-dun-reverse/data/data/dataset/test/images
+
+nc: 10
+names: ['库', '验', '全', '安', '体', '来', '元', '扩', '类', '特']
